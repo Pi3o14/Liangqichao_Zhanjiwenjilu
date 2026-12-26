@@ -23,8 +23,10 @@
 
 ## 电子版本
 
+- 百度网盘：https://pan.baidu.com/s/1CM0iLN55kTRD2UCgdfbRew?pwd=Good 密码: Good
 - GitHub：<https://github.com/Pi3o14?tab=repositories>
 - ResearchGate：<https://doi.org/10.13140/RG.2.2.18699.45608>
+- Google Drive：https://drive.google.com/drive/folders/1X5h5kMDMHDgQZSiQh0MPbKpV_J1MdKer?usp=sharing
 
 ## 建议引用
 
